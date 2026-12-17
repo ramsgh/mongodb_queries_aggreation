@@ -5,7 +5,7 @@ const app = express();
 app.use(express.json());
 
 // Connect to MongoDB
-mongoose.connect(process.env.MONGODB_URI || 'mongodb://admin:secretpassword@localhost:27017/ecommerce_d38?authSource=admin')
+mongoose.connect(process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/ecommerce_d38?authSource=admin')
 
 //mongoose_d37_demo?authSource=admin
 
